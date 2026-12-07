@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#020a28">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <title>ჯოკერი ონლაინ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app"></div>
+  <div id="modal"></div>
+  <div id="toast"></div>
+  <div id="rotate">
+    <svg viewBox="0 0 64 64" width="84" height="84" class="rotphone"><rect x="20" y="6" width="24" height="46" rx="5" fill="none" stroke="#fff" stroke-width="3"/><circle cx="32" cy="46" r="2" fill="#fff"/></svg>
+    <div class="rottitle">ამოაბრუნეთ მობილური</div>
+    <div class="rotsub">თამაში მუშაობს ჰორიზონტალურ ეკრანზე</div>
+    <button class="rotfs" onclick="toggleFS()">სრული ეკრანი და ავტომატური ბრუნვა</button>
+  </div>
+  <div id="wake">
+    <div class="wcards"><img src="cards/back.png?v=2" alt=""><img src="cards/J1.png?v=2" alt=""><img src="cards/H14.png?v=2" alt=""></div>
+    <div class="wtitle" id="waketitle">მაგიდას ვამზადებთ…</div>
+    <div class="wsub" id="wakesub">სერვერი იღვიძებს. პირველ ჩართვას შეიძლება 30–60 წამი დასჭირდეს.</div>
+    <div class="wbar"><i id="wakebar"></i></div>
+  </div>
+  <script src="vendor/socket.io.min.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
